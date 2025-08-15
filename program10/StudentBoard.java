@@ -3,7 +3,7 @@ import student.tetris2.*;
 /**
  *  Class where methods are implemented
  *  @author tejas20
- *  @version 2021.11.12
+ *  @version 2022.04.11
  */
 public class StudentBoard 
     implements Board
@@ -17,7 +17,7 @@ public class StudentBoard
     
     
     /**
-     *  Getter method to get width 
+     *  method to get width 
      *  @return width Returns an integer
      */
     public int getWidth()
@@ -26,7 +26,7 @@ public class StudentBoard
     }
     
     /**
-     * Getter method to get height
+     * method to get height
      * @return height Returns an Integer
      */
     public int getHeight()
@@ -34,11 +34,11 @@ public class StudentBoard
         return this.height;
     }
     
-    /**
-     * Getter method to get ColumnHeights
-     * @return columnHeights Returns an array
-     */
     @Override
+    /**
+     * method to get ColumnHeights
+     * @return columnHeights Returns an array
+     */    
     public int[] getColumnHeights()
     {
         for (int x = 0; x < this.getWidth(); x++)
@@ -57,11 +57,11 @@ public class StudentBoard
         return columnHeights;
     }
     
+    @Override
     /**
-     * Getter method for BlocksInAllRows
+     * method for BlocksInAllRows
      * @return blocksInAllRows returns an array
      */
-    @Override
     public int[] getBlocksInAllRows()
     {
         for (int x = 0; x < height; x++)
@@ -79,7 +79,7 @@ public class StudentBoard
     }
     
     /**
-     * Getter method for grid
+     * method for grid
      * @return grid Returns a 2d array
      */
     public boolean[][] getGrid()

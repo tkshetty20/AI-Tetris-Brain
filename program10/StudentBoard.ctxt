@@ -1,21 +1,19 @@
 #BlueJ class context
 comment0.target=StudentBoard
-comment0.text=\r\n\ \ Class\ where\ methods\ are\ implemented\r\n\ \ @author\ tejas20\r\n\ \ @version\ 2021.11.12\r\n
+comment0.text=\r\n\ \ Class\ where\ methods\ are\ implemented\r\n\ \ @author\ tejas20\r\n\ \ @version\ 2022.04.11\r\n
 comment1.params=
 comment1.target=int\ getWidth()
-comment1.text=\r\n\ \ Getter\ method\ to\ get\ width\ \r\n\ \ @return\ width\ Returns\ an\ integer\r\n
+comment1.text=\r\n\ \ method\ to\ get\ width\ \r\n\ \ @return\ width\ Returns\ an\ integer\r\n
 comment2.params=
 comment2.target=int\ getHeight()
-comment2.text=\r\n\ Getter\ method\ to\ get\ height\r\n\ @return\ height\ Returns\ an\ Integer\r\n
+comment2.text=\r\n\ method\ to\ get\ height\r\n\ @return\ height\ Returns\ an\ Integer\r\n
 comment3.params=
 comment3.target=int[]\ getColumnHeights()
-comment3.text=\r\n\ Getter\ method\ to\ get\ ColumnHeights\r\n\ @return\ columnHeights\ Returns\ an\ array\r\n
 comment4.params=
 comment4.target=int[]\ getBlocksInAllRows()
-comment4.text=\r\n\ Getter\ method\ for\ BlocksInAllRows\r\n\ @return\ blocksInAllRows\ returns\ an\ array\r\n
 comment5.params=
 comment5.target=boolean[][]\ getGrid()
-comment5.text=\r\n\ Getter\ method\ for\ grid\r\n\ @return\ grid\ Returns\ a\ 2d\ array\r\n
+comment5.text=\r\n\ method\ for\ grid\r\n\ @return\ grid\ Returns\ a\ 2d\ array\r\n
 comment6.params=width\ height
 comment6.target=StudentBoard(int,\ int)
 comment6.text=\r\n\ Initializes\ a\ newly\ created\ StudentBoard\ object.\r\n\ @param\ width\ Passes\ an\ integer\ as\ parameter\r\n\ @param\ height\ Passes\ an\ integer\ as\ parameter\r\n

@@ -6,7 +6,7 @@ import student.tetris2.*;
  *  Test class for methods in StudentBoard
  *
  *  @author tejas20
- *  @version 2021.11.13
+ *  @version 2022.04.11
  */
 public class StudentBoardTest
     extends TestCase
@@ -44,7 +44,7 @@ public class StudentBoardTest
     // ----------------------------------------------------------
     /*# Insert your own test methods here */
     /**
-     * Testing L piece
+     * Testing the L piece
      */
     public void testLonRow0()
     {
@@ -74,7 +74,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the L piece
      */
     public void testLonRow01()
     {
@@ -105,7 +105,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the L piece outofBounds
      */
     public void testplaceOUTBOUNDS()
     {
@@ -121,7 +121,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing L piece outofBounds
      */
     public void testplaceOUTBOUNDS2()
     {
@@ -137,7 +137,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing L piece outofBounds
      */
     public void testplaceOUTBOUNDS3()
     {
@@ -153,7 +153,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing L piece outofBounds
      */
     public void testplaceOUTBOUNDS4()
     {
@@ -169,7 +169,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing L piece on a full row
      */
     public void testplaceROWFILLED()
     {
@@ -185,7 +185,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing L piece at a bad spot
      */
     public void testplacePLACEBAD()
     {
@@ -201,7 +201,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing L piece at a good spot
      */
     public void testplacePLACEOK()
     {
@@ -217,7 +217,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the getcolumnHeight
      */
     public void testgetcolumnHeight()
     {
@@ -232,7 +232,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the hasBlockAt
      */
     public void testhasBlockAt()
     {
@@ -246,7 +246,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the hasBlockAt
      */
     public void testhasBlockAt2()
     {
@@ -260,7 +260,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the hasBlockAt
      */
     public void testhasBlockAt3()
     {
@@ -274,7 +274,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the hasBlockAt
      */
     public void testhasBlockAt4()
     {
@@ -287,7 +287,7 @@ public class StudentBoardTest
         
     }
     /**
-     * Testing
+     * Testing the hasBlockAt
      */
     public void testhasBlockAt5()
     {
@@ -299,7 +299,7 @@ public class StudentBoardTest
         assertThat(board.hasBlockAt(new Point(0, 0))).isEqualTo(true); 
     }
     /**
-     * Testing
+     * Testing the hasBlockAt
      */
     public void testhasBlockAt6()
     {
@@ -314,7 +314,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing Lpiece
+     * Testing the clearRow
      */
     public void testClearRow()
     {
@@ -327,7 +327,7 @@ public class StudentBoardTest
     }
     
     /**
-     * Testing
+     * Testing the clearRow
      */
     public void testClearRow2()
     {
@@ -340,7 +340,7 @@ public class StudentBoardTest
     }
     
     /**
-     * test
+     * test the getWidth
      */
     public void testgetWidth()
     {
@@ -349,7 +349,7 @@ public class StudentBoardTest
     }
     
     /**
-     * test
+     * test the getHeight
      */
     public void testgetHeight()
     {
@@ -358,7 +358,7 @@ public class StudentBoardTest
     }
     
     /**
-     *  TEST
+     *  test the getColumnHeights
      */
     public void testgetColumnHeights()
     {
